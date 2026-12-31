@@ -161,11 +161,11 @@ Ranked by infection Dice. In the best case the infection is close to the expert'
 
 If you use this work, please cite it as:
 
-> [YOUR NAME]. (2026). *CT Lung and COVID-19 Infection Segmentation*. [GITHUB REPOSITORY URL].
+> [IBEH PAULINE CHIOMA]. (2026). *CT Lung and COVID-19 Infection Segmentation*. [[GITHUB REPOSITORY URL](https://github.com/paulineibehchioma-boop/SEGMENTATION-USING-LUNG-CT)].
 
 The code is released under the MIT licence (see `LICENSE`). That licence covers my code only. The dataset keeps its own terms.
 
-**Contact:** [YOUR NAME], [YOUR EMAIL]
+**Contact:** [IBEH PAULINE CHIOMA], [paulineibehchioma@gmail.com]
 
 ---
 
