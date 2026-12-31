@@ -1,0 +1,7 @@
+# Packages imported by the notebook(s). Versions are not pinned because the notebooks do not record them.
+# On Kaggle most of these are already installed.
+numpy
+matplotlib
+nibabel
+torch
+scipy
